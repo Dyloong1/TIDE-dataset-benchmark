@@ -6,12 +6,12 @@
               <a>Yilong Dai<sup>1</sup>,</a>
               <a>Yiming Sun<sup>2</sup>,</a>
               <a>Yiheng Chen<sup>1</sup>,</a>
-              <a>Shengyu Chen<sup>2</sup>,</a>
-              <a>Peyman Givi<sup>2</sup>,</a>
+              <a>Shengyu Chen<sup>3</sup>,</a>
+              <a>Peyman Givi<sup>3</sup>,</a>
               <a>Xiaowei Jia<sup>2</sup>,</a>
               <a>Runlong Yu<sup>1</sup></a>
     <br>
-    <sup>1</sup>University of Alabama, <sup>2</sup>University of Pittsburgh<br>
+    <sup>1</sup>University of Alabama, <sup>2</sup>Rutgers University, <sup>3</sup>University of Pittsburgh<br>
   </p>
 
 <p align="center">
